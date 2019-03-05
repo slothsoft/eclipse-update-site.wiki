@@ -1,0 +1,107 @@
+#  Project Name
+
+[Build Status]
+
+- **Author:** [Stef Schulz](mailto:s.schulz@slothsoft.de)
+- **Repository:** <https://github.com/slothsoft/eclipse-builder-pattern>
+- **Open Issues:** <https://github.com/slothsoft/eclipse-builder-pattern/issues>
+- **Wiki:** <https://github.com/slothsoft/eclipse-builder-pattern/wiki>
+
+
+Explanation.
+
+![Screenshot](...)
+
+
+**Content of this file:**
+
+- [Getting Started](#getting-started)
+- [Versions](#versions)
+- [Features](#features)
+- [Tutorial](#tutorial)
+- [License](#license)
+
+
+
+## Getting Started
+
+### Prerequisites
+
+You need at least **Java 8** or above to run the code.
+
+
+
+
+### Installing
+
+This library is in Maven Central, so you can easily add it like this:
+
+```xml
+<dependency>
+    <groupId>de.slothsoft.random</groupId>
+    <artifactId>random</artifactId>
+    <version>2.0.0</version>
+</dependency>
+```
+
+For other build tools and the JAR take a look at [Maven Central](https://search.maven.org/artifact/de.slothsoft.random/random/2.0.0/jar) or the [MVN Repository](https://mvnrepository.com/artifact/de.slothsoft.random/random).
+
+
+
+### Using the Framework
+
+### Using the Example
+
+### Using the Challenge
+
+1. Clone this repository
+2. Import into the IDE of your choice
+3. Run `XXX` to see the challenge in action
+4. Create your own implementation of `Impl` and put it into `de.slothsoft.xxx.contrib`, then run `XXX` again to see your XXX
+
+```java   
+
+public class MyImpl extends AbstractImpl implements Impl {
+
+}
+```
+
+
+
+### Using the Plug-in
+
+**Update Site:** http://github.com/slothsoft/eclipse-update-site/raw/master/
+   
+1. Open your Eclipse IDE
+2. Open the "Install" dialog (*Help* -> *Install New Software*)
+3. Enter the URL of the update site
+4. Search for the plug-in ID ('de.slothsoft.builderpattern') or its name (**Builder Pattern**)
+5. Select and install via "Finish"
+     
+     
+
+##  Versions
+
+
+| Version       | Info    |
+| ------------- | ------- |
+| [1.1.0](https://github.com/slothsoft/eclipse-builder-pattern/milestone/2?closed=1) | ... |
+| [1.0.1](https://github.com/slothsoft/eclipse-builder-pattern/milestone/1?closed=1) | ... |
+| [1.0.0](https://github.com/slothsoft/eclipse-builder-pattern/milestone/1?closed=1) | ... |
+   
+
+## Features
+
+...
+
+
+
+## Tutorial
+
+...
+
+
+
+## License
+
+This project is licensed under the MIT License - see the [MIT license](https://opensource.org/licenses/MIT) for details.
