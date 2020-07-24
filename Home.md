@@ -1,6 +1,5 @@
-#  Eclipse Update Site
+#  Eclipse Update Site - Knowledge Base
 
-The update site for possibly millions of plug-ins.
+Pages that are relevant for more than one bundle of the update site.
 
-- [Builder Pattern](https://github.com/slothsoft/eclipse-builder-pattern) - A small plug-in that helps you create not only getters and setters, but fluent methods, too.
-  
+- [Release Process](Release-Process) - how to release these Tycho projects
