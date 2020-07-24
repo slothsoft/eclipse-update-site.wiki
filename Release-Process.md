@@ -33,6 +33,6 @@ More information on how to release with Tycho can be found [here](https://wiki.e
 1. Commit changes made during the release plus the new tag
 1. Create a GitHub release from the freshly created tag; the description should be taken from the README.md
     - **Title:** v&lt;version>
-    - **Description:** &lt;version description>: &#91;Issues](https://github.com/slothsoft/&lt;bundle names>/milestone/x?closed=1)
+    - **Description:** &lt;version description>: &#91;Issues](https://github.com/slothsoft/PROJECT/milestone/x?closed=1)
 
 
